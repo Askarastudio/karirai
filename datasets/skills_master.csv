@@ -1,0 +1,159 @@
+name,category
+JavaScript,Programming
+PHP,Programming
+Laravel,Framework
+Vue.js,Frontend
+React,Frontend
+HTML,Coding
+CSS,Coding
+Python,Programming
+SQL,Database
+MySQL,Database
+PostgreSQL,Database
+TensorFlow,Machine Learning
+PyTorch,Machine Learning
+Power BI,Data Visualization
+Excel,Data Analysis
+Google Ads,Marketing
+Meta Ads,Marketing
+SEO,Marketing
+Copywriting,Writing
+UI Design,Design
+UX Research,Design
+Figma,Design
+Adobe XD,Design
+Project Management,Management
+Scrum,Management
+Linux,Infrastructure
+Networking,Infrastructure
+Firewall,Infrastructure
+Accounting,Finance
+Budgeting,Finance
+Customer Service,Service
+Communication,Soft Skill
+Problem Solving,Soft Skill
+Leadership,Soft Skill
+TypeScript,Programming
+Java,Programming
+Kotlin,Programming
+C#,Programming
+C++,Programming
+Go,Programming
+R,Programming
+Dart,Programming
+MATLAB,Programming
+Rust,Programming
+Scala,Programming
+Bash,Programming
+SASS,Frontend
+Tailwind CSS,Frontend
+Bootstrap,Frontend
+Material UI,Frontend
+Next.js,Frontend
+Nuxt.js,Frontend
+Angular,Frontend
+Svelte,Frontend
+Framer Motion,Frontend
+Redux,Frontend
+Webpack,Frontend
+Vite,Frontend
+Node.js,Backend
+Express.js,Backend
+Django,Backend
+Flask,Backend
+Spring Boot,Backend
+ASP.NET,Backend
+FastAPI,Backend
+Ruby on Rails,Backend
+REST API,Backend
+GraphQL,Backend
+WebSocket,Backend
+MongoDB,Database
+Redis,Database
+Firebase,Database
+Oracle,Database
+SQL Server,Database
+Cassandra,Database
+DynamoDB,Database
+Snowflake,Database
+BigQuery,Database
+ETL,Database
+Data Warehousing,Database
+Data Modeling,Database
+NoSQL,Database
+AWS,Cloud
+Google Cloud,Cloud
+Azure,Cloud
+Cloudflare,Cloud
+Docker,DevOps
+Kubernetes,DevOps
+Terraform,DevOps
+Ansible,DevOps
+CI/CD,DevOps
+Jenkins,DevOps
+GitLab CI,DevOps
+NGINX,DevOps
+Apache,DevOps
+Reverse Proxy,DevOps
+Network Security,Cybersecurity
+Penetration Testing,Cybersecurity
+Ethical Hacking,Cybersecurity
+IDS/IPS,Cybersecurity
+SIEM,Cybersecurity
+Threat Hunting,Cybersecurity
+Incident Response,Cybersecurity
+Malware Analysis,Cybersecurity
+Cryptography,Cybersecurity
+Pandas,Data Science
+NumPy,Data Science
+Matplotlib,Data Science
+Seaborn,Data Science
+Jupyter Notebook,Data Science
+Deep Learning,Data Science
+NLP,Data Science
+Computer Vision,Data Science
+Recommendation System,Data Science
+MLOps,Data Science
+Power Query,Data Analysis
+Google Data Studio,Data Visualization
+Dashboarding,Data Visualization
+Statistics,Data Analysis
+Forecasting,Data Analysis
+Email Marketing,Marketing
+Branding,Marketing
+Marketing Analytics,Marketing
+Social Media Strategy,Marketing
+Funnel Optimization,Marketing
+Content Writing,Writing
+Technical Writing,Writing
+Photoshop,Design
+Illustrator,Design
+After Effects,Design
+Premiere Pro,Design
+3D Modeling,Design
+Wireframing,Design
+Design System,Design
+Typography,Design
+Logo Design,Design
+Agile Methodology,Management
+Risk Management,Management
+Business Strategy,Management
+Change Management,Management
+Time Management,Management
+Decision Making,Management
+Leadership,Management
+Team Coordination,Management
+Process Optimization,Operations
+SLA Management,Operations
+Service Desk,Operations
+CRM,Operations
+Complaint Handling,Service
+Client Handling,Service
+Negotiation,Soft Skill
+Critical Thinking,Soft Skill
+Adaptability,Soft Skill
+Creativity,Soft Skill
+Collaboration,Soft Skill
+Emotional Intelligence,Soft Skill
+Public Speaking,Soft Skill
+Teamwork,Soft Skill

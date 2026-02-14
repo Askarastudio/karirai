@@ -1,0 +1,11 @@
+id,title,family,summary,salary_low,salary_high
+1,"Full Stack Developer",Technology,"Mengembangkan aplikasi web dari frontend hingga backend dengan teknologi modern",0,0
+2,"Data Scientist",Technology,"Menganalisis data kompleks dan membangun model machine learning untuk insight bisnis",0,0
+3,"UI/UX Designer",Design,"Merancang interface dan experience yang user-friendly dan menarik",0,0
+4,"DevOps Engineer",Technology,"Mengelola infrastructure, automation, dan deployment pipeline",0,0
+5,"Mobile App Developer",Technology,"Mengembangkan aplikasi mobile untuk iOS dan Android",0,0
+6,"Backend Developer",Technology,"Membangun server-side logic dan database architecture",0,0
+7,"Frontend Developer",Technology,"Membangun user interface yang responsive dan interactive",0,0
+8,"Product Manager",Business,"Mengelola product lifecycle dari ideation hingga launch",0,0
+9,"Digital Marketing Specialist",Business,"Mengelola strategi marketing digital dan campaign",0,0
+10,"Machine Learning Engineer",Technology,"Membangun dan deploy model machine learning ke production",0,0

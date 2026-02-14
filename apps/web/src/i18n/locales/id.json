@@ -1,0 +1,145 @@
+{
+  "landing": {
+    "hero": {
+      "title": "Temukan Karir Impianmu dengan Kecerdasan Buatan",
+      "subtitle": "KARIR AI menggunakan Machine Learning untuk memberikan rekomendasi karir yang dipersonalisasi berdasarkan kepribadian dan minat Anda",
+      "cta": "Mulai Temukan Karirmu"
+    },
+    "about": {
+      "title": "Tentang KARIR AI",
+      "description": "KARIR AI adalah sistem rekomendasi karir berbasis AI yang dikembangkan oleh UNSIA S501 Kelompok 6. Menggunakan analisis kepribadian OCEAN (Big Five) dan teknologi NLP terkini, kami membantu Anda menemukan karir yang paling sesuai dengan profil Anda."
+    },
+    "benefits": {
+      "title": "Mengapa Memilih KARIR AI?"
+    },
+    "howItWorks": {
+      "title": "Bagaimana Cara Kerjanya?",
+      "step1": {
+        "title": "Daftar & Login",
+        "description": "Buat akun gratis dalam 30 detik"
+      },
+      "step2": {
+        "title": "Isi Kuesioner",
+        "description": "Jawab 20 pertanyaan kepribadian OCEAN"
+      },
+      "step3": {
+        "title": "Dapatkan Rekomendasi",
+        "description": "AI menganalisis dan memberikan 10 karir terbaik"
+      },
+      "step4": {
+        "title": "Mulai Perjalanan",
+        "description": "Ikuti roadmap pembelajaran yang dipersonalisasi"
+      }
+    },
+    "technology": {
+      "title": "Teknologi Machine Learning yang Kami Gunakan"
+    },
+    "finalCta": {
+      "title": "Siap Menemukan Karir Impianmu?",
+      "description": "Bergabunglah dengan ribuan pengguna yang telah menemukan karir yang tepat dengan KARIR AI",
+      "button": "Mulai Sekarang - Gratis!"
+    },
+    "features": {
+      "title": "Mengapa KARIRAI?",
+      "ocean": {
+        "title": "Analisis Kepribadian OCEAN",
+        "description": "Dapatkan pemahaman mendalam tentang kepribadianmu dengan model Big Five yang terbukti ilmiah"
+      },
+      "ai": {
+        "title": "Rekomendasi Karir AI",
+        "description": "Teknologi AI canggih mencocokkan profilmu dengan ribuan pilihan karir yang sesuai"
+      },
+      "roadmap": {
+        "title": "Roadmap Pembelajaran",
+        "description": "Dapatkan panduan langkah demi langkah untuk mengembangkan skill yang dibutuhkan"
+      },
+      "premium": {
+        "title": "Narasi Personal Premium",
+        "description": "Pengguna premium mendapat coaching narrative yang dipersonalisasi dengan GPT-4"
+      }
+    },
+    "testimonials": {
+      "title": "Apa Kata Mereka"
+    },
+    "cta": {
+      "title": "Siap Menemukan Karir yang Tepat?",
+      "subtitle": "Mulai perjalanan karirmu sekarang dengan asesmen gratis",
+      "button": "Mulai Sekarang"
+    }
+  },
+  "assessment": {
+    "title": "Kuisioner Kepribadian OCEAN",
+    "subtitle": "Jawab dengan jujur sesuai kondisi Anda saat ini",
+    "progress": "Selesai",
+    "back": "Kembali",
+    "next": "Berikutnya",
+    "continue": "Lanjut ke Minat",
+    "interests": {
+      "title": "Minat & Keahlian",
+      "interestsLabel": "Minat Anda",
+      "interestsPlaceholder": "Contoh: data analysis, bisnis, desain grafis, teknologi...",
+      "interestsHint": "Ceritakan bidang atau topik yang Anda minati",
+      "skillsLabel": "Keahlian (Opsional)",
+      "skillsPlaceholder": "Ketik skill dan tekan Enter...",
+      "skillsHint": "Contoh: SQL, Python, Power BI, Photoshop (tekan Enter untuk menambah)",
+      "submit": "Selesai & Lihat Hasil"
+    },
+    "celebration": "Bagus! Sekarang ceritakan minat Anda"
+  },
+  "results": {
+    "title": "Hasil Analisis Kepribadian",
+    "subtitle": "Temukan karir yang paling cocok dengan kepribadianmu",
+    "oceanProfile": "Profil OCEAN Anda",
+    "topCareers": "Rekomendasi Karir Terbaik",
+    "matchScore": "Match Score",
+    "skillsNeeded": "Skill yang Dibutuhkan",
+    "viewPlan": "Lihat Rencana Pembelajaran",
+    "downloadPdf": "Download PDF",
+    "backToAssessment": "Isi Kuisioner Lagi",
+    "loading": "Memuat rekomendasi...",
+    "refresh": "Refresh"
+  },
+  "auth": {
+    "login": "Login",
+    "register": "Register",
+    "email": "Email",
+    "password": "Password",
+    "confirmPassword": "Konfirmasi Password",
+    "name": "Nama Lengkap",
+    "loginButton": "Login",
+    "registerButton": "Register",
+    "backToHome": "Kembali ke Beranda",
+    "passwordMismatch": "Password tidak cocok"
+  },
+  "dashboard": {
+    "welcome": "Selamat Datang",
+    "home": "Dashboard",
+    "assessment": "Temukan Karir Saya",
+    "results": "Lihat Rekomendasi Karir",
+    "premium": "Fitur Premium",
+    "upgrade": "Upgrade Premium",
+    "logout": "Logout",
+    "quickActions": "Aksi Cepat",
+    "recentActivity": "Aktivitas Terakhir",
+    "stats": {
+      "assessmentStatus": "Status Assessment",
+      "accountStatus": "Status Akun",
+      "recommendations": "Rekomendasi"
+    }
+  },
+  "premium": {
+    "title": "Fitur Premium KARIR AI",
+    "subtitle": "Tingkatkan pengalaman Anda dengan fitur-fitur eksklusif",
+    "comparison": "Perbandingan Fitur",
+    "benefits": "Keuntungan Premium",
+    "upgrade": "Upgrade Sekarang",
+    "alreadyPremium": "Anda adalah Member Premium!"
+  },
+  "common": {
+    "close": "Tutup",
+    "save": "Simpan",
+    "cancel": "Batal",
+    "loading": "Memuat...",
+    "error": "Terjadi kesalahan"
+  }
+}

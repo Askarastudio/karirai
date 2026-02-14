@@ -1,0 +1,145 @@
+{
+  "landing": {
+    "hero": {
+      "title": "Find Your Dream Career with Artificial Intelligence",
+      "subtitle": "KARIR AI uses Machine Learning to provide personalized career recommendations based on your personality and interests",
+      "cta": "Start Finding Your Career"
+    },
+    "about": {
+      "title": "About KARIR AI",
+      "description": "KARIR AI is an AI-based career recommendation system developed by UNSIA S501 Group 6. Using OCEAN (Big Five) personality analysis and cutting-edge NLP technology, we help you find the career that best suits your profile."
+    },
+    "benefits": {
+      "title": "Why Choose KARIR AI?"
+    },
+    "howItWorks": {
+      "title": "How Does It Work?",
+      "step1": {
+        "title": "Sign Up & Login",
+        "description": "Create a free account in 30 seconds"
+      },
+      "step2": {
+        "title": "Take the Questionnaire",
+        "description": "Answer 20 OCEAN personality questions"
+      },
+      "step3": {
+        "title": "Get Recommendations",
+        "description": "AI analyzes and provides 10 best careers"
+      },
+      "step4": {
+        "title": "Start Your Journey",
+        "description": "Follow personalized learning roadmap"
+      }
+    },
+    "technology": {
+      "title": "Machine Learning Technologies We Use"
+    },
+    "finalCta": {
+      "title": "Ready to Find Your Dream Career?",
+      "description": "Join thousands of users who have found the right career with KARIR AI",
+      "button": "Get Started - Free!"
+    },
+    "features": {
+      "title": "Why KARIRAI?",
+      "ocean": {
+        "title": "OCEAN Personality Analysis",
+        "description": "Get deep insights into your personality with the scientifically proven Big Five model"
+      },
+      "ai": {
+        "title": "AI Career Recommendations",
+        "description": "Advanced AI technology matches your profile with thousands of suitable career options"
+      },
+      "roadmap": {
+        "title": "Learning Roadmap",
+        "description": "Get step-by-step guidance to develop the skills you need"
+      },
+      "premium": {
+        "title": "Premium Personal Narrative",
+        "description": "Premium users get personalized coaching narratives powered by GPT-4"
+      }
+    },
+    "testimonials": {
+      "title": "What They Say"
+    },
+    "cta": {
+      "title": "Ready to Find the Right Career?",
+      "subtitle": "Start your career journey now with a free assessment",
+      "button": "Get Started"
+    }
+  },
+  "assessment": {
+    "title": "OCEAN Personality Questionnaire",
+    "subtitle": "Answer honestly according to your current condition",
+    "progress": "Complete",
+    "back": "Back",
+    "next": "Next",
+    "continue": "Continue to Interests",
+    "interests": {
+      "title": "Interests & Skills",
+      "interestsLabel": "Your Interests",
+      "interestsPlaceholder": "Example: data analysis, business, graphic design, technology...",
+      "interestsHint": "Tell us about fields or topics you're interested in",
+      "skillsLabel": "Skills (Optional)",
+      "skillsPlaceholder": "Type skill and press Enter...",
+      "skillsHint": "Example: SQL, Python, Power BI, Photoshop (press Enter to add)",
+      "submit": "Complete & View Results"
+    },
+    "celebration": "Great! Now tell us about your interests"
+  },
+  "results": {
+    "title": "Personality Analysis Results",
+    "subtitle": "Discover careers that best match your personality",
+    "oceanProfile": "Your OCEAN Profile",
+    "topCareers": "Best Career Recommendations",
+    "matchScore": "Match Score",
+    "skillsNeeded": "Skills Needed",
+    "viewPlan": "View Learning Plan",
+    "downloadPdf": "Download PDF",
+    "backToAssessment": "Take Questionnaire Again",
+    "loading": "Loading recommendations...",
+    "refresh": "Refresh"
+  },
+  "auth": {
+    "login": "Login",
+    "register": "Register",
+    "email": "Email",
+    "password": "Password",
+    "confirmPassword": "Confirm Password",
+    "name": "Full Name",
+    "loginButton": "Login",
+    "registerButton": "Register",
+    "backToHome": "Back to Home",
+    "passwordMismatch": "Passwords do not match"
+  },
+  "dashboard": {
+    "welcome": "Welcome",
+    "home": "Dashboard",
+    "assessment": "Find My Career",
+    "results": "View Career Recommendations",
+    "premium": "Premium Features",
+    "upgrade": "Upgrade Premium",
+    "logout": "Logout",
+    "quickActions": "Quick Actions",
+    "recentActivity": "Recent Activity",
+    "stats": {
+      "assessmentStatus": "Assessment Status",
+      "accountStatus": "Account Status",
+      "recommendations": "Recommendations"
+    }
+  },
+  "premium": {
+    "title": "KARIR AI Premium Features",
+    "subtitle": "Enhance your experience with exclusive features",
+    "comparison": "Feature Comparison",
+    "benefits": "Premium Benefits",
+    "upgrade": "Upgrade Now",
+    "alreadyPremium": "You are a Premium Member!"
+  },
+  "common": {
+    "close": "Close",
+    "save": "Save",
+    "cancel": "Cancel",
+    "loading": "Loading...",
+    "error": "An error occurred"
+  }
+}
